@@ -1,0 +1,16 @@
+# Python venv
+.venv/
+
+# Model checkpoints / huge artifacts
+distilbert-squad-small/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Misc
+.DS_Store
